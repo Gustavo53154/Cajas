@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { useCurrentUser } from "@/hooks/useAuth";
+import { useCurrentSession } from "@/hooks/useAuth";
 
 export default function HomePage() {
   const router = useRouter();
